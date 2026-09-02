@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm ShaoKai Zheng 👋</h1>
 
 <p align="center">
-  Indie developer in Hangzhou, China. I build small, fast, native apps for the Mac —
-  the kind that live in the menu bar, answer to a keyboard shortcut, and get out of your way.
+  Front-end / full-stack engineer in Hangzhou with 15 years of shipping web products, from Vue, React and Next.js front ends to Node.js back ends, most recently leading front-end teams.<br>
+  On the side I build native Mac apps: small, fast tools that live in the menu bar, answer to a keyboard shortcut, and get out of your way.
 </p>
 
 <p align="center">
@@ -90,7 +90,7 @@
 <summary>中文简介</summary>
 <br>
 
-杭州独立开发者，专注 macOS 原生应用：常驻菜单栏、快捷键唤起、不打扰。
+杭州前端 / 全栈工程师，15 年 Web 开发经验（Vue、React、Next.js、Node.js），带过前端团队。业余做 macOS 原生应用：常驻菜单栏、快捷键唤起、不打扰。
 
 - **[Overlay](https://overlay.top)** — 一键唤起、浮在全屏应用之上的网页工作台
 - **[Kopit](https://kopit.app)** — 键盘优先的 macOS 剪贴板管理器
