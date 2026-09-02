@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Kopit Cal">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5825f"/>
+      <stop offset="1" stop-color="#e2563d"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f2eee6"/>
+    </linearGradient>
+  </defs>
+  <rect x="96" y="96" width="832" height="832" rx="196" fill="url(#bg)"/>
+  <!-- calendar page -->
+  <rect x="208" y="236" width="608" height="580" rx="72" fill="url(#page)"/>
+  <!-- header band -->
+  <path d="M208 308 a72 72 0 0 1 72-72 h464 a72 72 0 0 1 72 72 v56 H208 z" fill="#e7b24e"/>
+  <!-- rings -->
+  <rect x="320" y="196" width="40" height="104" rx="20" fill="#3a2018"/>
+  <rect x="664" y="196" width="40" height="104" rx="20" fill="#3a2018"/>
+  <!-- big day number -->
+  <text x="512" y="672" fill="#e2563d" font-family="-apple-system, 'SF Pro Display', system-ui, sans-serif" font-size="336" font-weight="800" text-anchor="middle">13</text>
+  <!-- lunar tick -->
+  <text x="512" y="762" fill="#9a8f7e" font-family="-apple-system, system-ui, sans-serif" font-size="86" font-weight="600" text-anchor="middle">廿九</text>
+</svg>
