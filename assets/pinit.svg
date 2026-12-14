@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824">
+  <!-- Drawn from the same geometry as scripts/make-pinit-icon.swift in the Kopit
+       repo ("一笔钉 · 圆胖"): an 824px rounded coral tile, one white stroke rising
+       into the open bowl of a P, a white pin-head dot inside.
+       The viewBox is cropped to the tile, so the icon is full bleed like every other
+       app icon on these sites (kopit / framit / markit). The .icns keeps Apple's
+       100px grid margin; on a web page that margin read as a blank ring around the
+       logo, smaller than its neighbours. Coordinates stay in the app's 1024 space.
+       The shadow is drawn from a <use> copy through a shadow-only filter and the
+       mark itself is unfiltered: Safari rasterises filtered content at 1x, which
+       made the logo soft on Retina (Kopit-web scripts/fix-svg-shadows.mjs). -->
+  <defs>
+    <linearGradient id="bed" x1="0" y1="100" x2="0" y2="924" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF9677"/>
+      <stop offset="1" stop-color="#E8475C"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="200" x2="0" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FCEDE8"/>
+    </linearGradient>
+    <linearGradient id="dot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F4F1F0"/>
+    </linearGradient>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="22"/><feOffset dx="0" dy="16" result="o0"/><feFlood flood-color="#7A1636" flood-opacity="0.3"/><feComposite in2="o0" operator="in" result="s0"/></filter>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bed)"/>
+  <use href="#lift-src1" filter="url(#lift)"/><g id="lift-src1" transform="translate(-48 -10)">
+    <path d="M410 770V404A150 150 0 1 1 560 554" fill="none" stroke="url(#line)" stroke-width="116" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="560" cy="404" r="50" fill="url(#dot)"/>
+  </g>
+</svg>

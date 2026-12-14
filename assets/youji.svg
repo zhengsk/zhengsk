@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<clipPath id="clip"><rect width="1000" height="1000" rx="225" /></clipPath>
+<linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur in="SourceAlpha" stdDeviation="16"/><feOffset dx="0" dy="14" result="o0"/><feFlood flood-color="#000" flood-opacity=".28"/><feComposite in2="o0" operator="in" result="s0"/></filter>
+</defs>
+<g transform="translate(0 0) scale(1.024)">
+
+<g clip-path="url(#clip)">
+<rect width="1000" height="1000" fill="#6A3BFF"/>
+<g transform="translate(500 500) scale(1) translate(-500 -500)"><circle cx="200" cy="200" r="39" fill="#592BE8" /><circle cx="200" cy="350" r="39" fill="#592BE8" /><circle cx="200" cy="500" r="39" fill="#592BE8" /><circle cx="200" cy="800" r="39" fill="#592BE8" /><circle cx="350" cy="200" r="39" fill="#592BE8" /><circle cx="350" cy="350" r="39" fill="#592BE8" /><circle cx="350" cy="800" r="39" fill="#592BE8" /><circle cx="500" cy="200" r="39" fill="#592BE8" /><circle cx="500" cy="350" r="39" fill="#592BE8" /><circle cx="500" cy="650" r="39" fill="#592BE8" /><circle cx="500" cy="800" r="39" fill="#592BE8" /><circle cx="650" cy="200" r="39" fill="#592BE8" /><circle cx="650" cy="650" r="39" fill="#592BE8" /><circle cx="650" cy="800" r="39" fill="#592BE8" /><circle cx="800" cy="200" r="39" fill="#592BE8" /><circle cx="800" cy="500" r="39" fill="#592BE8" /><circle cx="800" cy="650" r="39" fill="#592BE8" /><circle cx="800" cy="800" r="39" fill="#592BE8" /><circle cx="200" cy="650" r="64.5" fill="#FFFFFF" /><circle cx="350" cy="650" r="64.5" fill="#FFFFFF" /><circle cx="350" cy="500" r="64.5" fill="#FFFFFF" /><circle cx="500" cy="500" r="64.5" fill="#FFFFFF" /><circle cx="650" cy="500" r="64.5" fill="#FFFFFF" /><circle cx="650" cy="350" r="64.5" fill="#FFFFFF" /><circle cx="800" cy="350" r="70.95" fill="#FF4013" /></g>
+<rect width="1000" height="1000" fill="url(#gloss)"/>
+</g>
+<rect x="1.5" y="1.5" width="997" height="997" rx="224" fill="none" stroke="#000" stroke-opacity=".08" stroke-width="3"/>
+</g>
+</svg>

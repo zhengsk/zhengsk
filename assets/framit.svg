@@ -1,41 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Framit">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Framit">
+  <!--
+    Kept in sync by hand with the macOS app icon: Kopit/scripts/make-framit-icon.swift
+    ("琥珀底白框 · 短臂圆角", 2026-10). Every number below is that script's >=192px tier
+    applied to a 1024 tile — mark 0.64 of the tile, stroke 0.105 of the mark, arm 0.33 of
+    the stroke centre line, dot 0.20 of the mark, elbow 2.1x the stroke, tile radius 0.2237;
+    bed amber -> coral at 160deg, white mark, rim light at 0.6 strength.
+
+    1024 with the tile filling the whole viewBox matches the sibling marks
+    (kopit / markit / lilical), and mirrors how the .icns is built — there the outer 8.5%
+    is transparent padding macOS's icon grid expects, which a web logo does not want.
+
+    The shadow is drawn from a <use> copy through a shadow-only filter and the mark itself
+    is unfiltered: Safari rasterises filtered content at 1x, which makes a logo soft on
+    Retina (Kopit-web scripts/fix-svg-shadows.mjs).
+  -->
   <defs>
-    <linearGradient id="framit-body" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2a2a31" />
-      <stop offset="1" stop-color="#17171c" />
+    <linearGradient id="framit-body" x1="287.6" y1="-104.7" x2="736.4" y2="1128.7" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6bb55" />
+      <stop offset="1" stop-color="#ea7448" />
     </linearGradient>
-    <linearGradient id="framit-accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f7b95c" />
-      <stop offset="1" stop-color="#e2705a" />
+
+    <!-- ONE ramp across the whole mark, in user space; coordinates are the mark's bounding box. -->
+    <linearGradient id="framit-mark" x1="184" y1="184" x2="840" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#fff3e6" />
     </linearGradient>
+
+    <linearGradient id="framit-rim" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.036" />
+    </linearGradient>
+
+    <filter id="framit-lift" x="-20%" y="-20%" width="140%" height="145%"><feGaussianBlur in="SourceAlpha" stdDeviation="16.9"/><feOffset dx="0" dy="14.5" result="o0"/><feFlood flood-color="#7a3510" flood-opacity="0.18"/><feComposite in2="o0" operator="in"/></filter>
   </defs>
 
-  <rect width="64" height="64" rx="14" fill="url(#framit-body)" />
-  <rect
-    x="0.75"
-    y="0.75"
-    width="62.5"
-    height="62.5"
-    rx="13.25"
-    fill="none"
-    stroke="#ffffff"
-    stroke-opacity="0.09"
-  />
+  <rect width="1024" height="1024" rx="229" fill="url(#framit-body)" />
 
-  <!-- Four corner brackets: the selection marquee, which is the one gesture
-       every screenshot tool shares and the thing the product is named after. -->
-  <g
-    fill="none"
-    stroke="url(#framit-accent)"
-    stroke-width="4"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  >
-    <path d="M18 26v-4a4 4 0 0 1 4-4h4" />
-    <path d="M38 18h4a4 4 0 0 1 4 4v4" />
-    <path d="M46 38v4a4 4 0 0 1-4 4h-4" />
-    <path d="M26 46h-4a4 4 0 0 1-4-4v-4" />
+  <!--
+    Four corner brackets — the selection marquee — and the centre dot. Drawn on the
+    stroke's centre line (218.8..805.2), so the stroke's outer edge lands on the mark's bounds.
+  -->
+  <use href="#framit-mark-src" filter="url(#framit-lift)" />
+  <g id="framit-mark-src">
+    <g fill="none" stroke="url(#framit-mark)" stroke-width="69" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M218.8 412.3V363.7A144.9 144.9 0 0 1 363.7 218.8H412.3"/>
+    <path d="M611.7 218.8H660.3A144.9 144.9 0 0 1 805.2 363.7V412.3"/>
+    <path d="M805.2 611.7V660.3A144.9 144.9 0 0 1 660.3 805.2H611.7"/>
+    <path d="M412.3 805.2H363.7A144.9 144.9 0 0 1 218.8 660.3V611.7"/>
+    </g>
+    <circle cx="512" cy="512" r="65.5" fill="url(#framit-mark)" />
   </g>
 
-  <circle cx="32" cy="32" r="3.25" fill="url(#framit-accent)" />
+  <rect x="3.7" y="3.7" width="1016.6" height="1016.6" rx="225.3" fill="none" stroke="url(#framit-rim)" stroke-width="7.4" />
 </svg>
